@@ -1,0 +1,61 @@
+.navbar {
+  background: #000;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1440px;
+  margin-top: -4rem;
+  margin-bottom: -5rem;
+  padding: 35px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo h3 {
+  height: 20px;
+  color: #fff;
+}
+
+.nav-desktop {
+  display: none;
+  gap: 34px;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #d87d4a;
+}
+
+.cart-icon img {
+  width: 23px;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 0;
+}
+
+/* Tablet & Desktop */
+@media (min-width: 768px) {
+  .navbar-container {
+    padding: 35px 40px;
+  }
+  .nav-desktop {
+    display: flex;
+  }
+}

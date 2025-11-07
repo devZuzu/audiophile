@@ -1,0 +1,343 @@
+/* Global */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Hero */
+.hero {
+  background-color: #000; /* keep background dark */
+  color: #fff;
+  min-height: 729px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+  margin-bottom: 5rem;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  gap: 80px;
+}
+
+/* Left side text */
+.hero-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.overline {
+  font-size: 14px;
+  letter-spacing: 10px;
+  opacity: 0.5;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 58px;
+  letter-spacing: 2px;
+  margin: 24px 0;
+  text-transform: uppercase;
+}
+
+.hero-desc {
+  font-size: 15px;
+  line-height: 25px;
+  opacity: 0.75;
+  margin-bottom: 28px;
+  max-width: 400px;
+}
+
+.btn-primary {
+  background: #d87d4a;
+  color: #fff;
+  border: none;
+  padding: 15px 31px;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: fit-content;
+}
+
+.btn-primary:hover {
+  background: #fbaf85;
+}
+
+/* Right side image */
+.hero.image img {
+  width: 400%;
+  max-width: 600px;
+  border-radius: 8px;
+  object-fit: cover;
+  justify-self: end;
+  transform: scale(1.1);
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 68px;
+ /*  margin: 120px 0; */
+ margin-top: 2rem;
+  align-items: center;
+}
+
+.category {
+  text-align: center;
+  position: relative;
+  gap: 80px;
+}
+
+.category img {
+  width: 130px;
+  margin-bottom: 40px;
+}
+
+.category h3 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.btn-shop {
+  background: transparent;
+  border: none;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #000;
+  opacity: 0.5;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 auto;
+}
+
+.btn-shop::after {
+  color: #d87d4a;
+  font-weight: 700;
+}
+
+/* ZX9 Speaker */
+.featured-zx9 {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 120px;
+  text-align: left;
+}
+
+.zx9-img img {
+  width: 100%;
+  max-width: 540px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.zx9-text h2 {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.zx9-text p {
+  font-size: 15px;
+  line-height: 25px;
+  opacity: 0.75;
+  margin-bottom: 32px;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-product {
+ /*  background: #d87d4a; */
+  color: #000;
+  border: 1px solid #000 ;
+  padding: 15px 31px;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: fit-content;
+}
+
+.btn-product:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* ZX7 Speaker */
+.featured-zx7 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 120px;
+}
+
+.zx7-text {
+  background: #f1f1f1;
+  padding: 101px 24px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.zx7-text h2 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+
+.zx7-img img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* YX1 Earphones */
+.featured-yx1 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 120px;
+}
+
+.yx1-img img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.yx1-text {
+  background: #f1f1f1;
+  padding: 41px 24px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.yx1-text h2 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+
+/* Best Gear */
+.best-gear {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 120px;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.best-text h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 12rem;
+}
+
+.best-text h2 span {
+  color: #d87d4a;
+}
+
+.best-text p {
+  font-size: 15px;
+  line-height: 25px;
+  opacity: 0.75;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.best-img img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 5rem;
+  margin-bottom: 4rem;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+  .hero {
+    background-image: url('/assets/images/hero-xx99-tablet.jpg');
+  }
+
+  .featured-zx7 {
+    flex-direction: row;
+    align-items: center;
+  }
+  .zx7-text {
+    flex: 1;
+    padding: 101px 60px;
+  }
+  .zx7-img {
+    flex: 1;
+  }
+
+  .featured-yx1 {
+    flex-direction: row;
+  }
+  .yx1-img {
+    flex: 1;
+  }
+  .yx1-text {
+    flex: 1;
+    padding: 101px 60px;
+  }
+
+  .best-gear {
+    flex-direction: row;
+    text-align: left;
+    gap: 100px;
+  }
+  .best-text {
+    flex: 1;
+  }
+  .best-img {
+    flex: 1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    background-image: url('/assets/images/hero-xx99-desktop.jpg');
+  }
+  .hero-container {
+    text-align: left;
+    margin-left: 0;
+    max-width: 400px;
+  }
+
+  .categories {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .container {
+    padding: 0 40px;
+  }
+}
